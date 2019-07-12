@@ -4,7 +4,7 @@
 * Create a profile for a category to create an associated distribution grid
 
 ## Name of distribution 
-*ADD to create a new Distribution, SAVE to store the name and EDIT to make changes
+* ADD to create a new Distribution, SAVE to store the name and EDIT to make changes
 
 ## Distribution details
 * ADD new grid or double click an existing grid to select it and EDIT
@@ -13,7 +13,7 @@
 ## Grid details -- Enter a name to identify distribution locations
 
 ## Locations
-*ADD or DELETE locations, use drop-box to select branch, location and quantity SAVE selections
+* ADD or DELETE locations, use drop-box to select branch, location and quantity SAVE selections
 
 ***
 
