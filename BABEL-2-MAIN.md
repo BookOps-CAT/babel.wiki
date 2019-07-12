@@ -1,7 +1,5 @@
-# Babel 2
-### Setup options
-1. Select user by clicking on icon
-2. Select Library system with radio button 
+# Main Menu
+![Main Menu](https://drive.google.com/open?id=1DS_lNMyakxdzSFvRSjAK9dqdLjm6a6oT)
 ## Main Menu Functions
 1. Import
 2. Cart
@@ -11,3 +9,10 @@
 6. Funds
 7. Tables	
 8. Settings
+
+## Setup options
+1. Select user: click on icon at top left to select user from drop-down menu
+	User can be created from Tables
+2. Select Library system with radio button 
+	BPL or NYPL
+Setup options can be accessed from any of the other screens
