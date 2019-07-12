@@ -21,9 +21,12 @@ Standard buttons used across all functions
 ## Additional buttons used for Cart
 ## Create MARC file
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/creMARC.png)
+* Create a MARC file using the data in the cart
 ## Create Order Sheet
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/
+![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/createorder.png)
+* Create an Order Sheet using the data in the cart
 ## Copy Cart
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/copycart.png)
+* Copy the contents of the cart
 ## Link ID's 
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/linkIDs
+![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/linkids.png)
