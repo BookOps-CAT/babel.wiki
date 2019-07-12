@@ -1,5 +1,5 @@
 # Grids
-![Grids](https://github.com/BookOps-CAT/babel/tree/mfgbranch/helpPngs/grids.png)
+![Grids](https://github.com/BookOps-CAT/babel/blob/mfgbranch/helpPngs/grids.png)
 ## Distributions
 ### Create a profile for a category to create an associated distribution grid
 
