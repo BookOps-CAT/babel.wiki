@@ -5,4 +5,7 @@
 * Load -- select file to load as the vendor spreadsheet
 * Designate the correct rows and columns using integer values 
 * Import the sheet to name the cart
---Note that each vendor spreadsheet will be different
+
+***
+
+Note that vendor spreadsheets vary significantly as to data and formatting
