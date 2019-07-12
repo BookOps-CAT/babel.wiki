@@ -1,4 +1,4 @@
-Standard buttons 
+Standard buttons used across all functions
 
 ## Add 
 ![](https://github.com/BookOps-CAT/babel/blob/mfgbranch/helpPngs/add.png)
