@@ -4,7 +4,7 @@
 Select a cart to see the cart name, status, owner, creation and update dates, library, blanket PO, languages, vendors, material types, audiences, and funds.
 
 ***
-#Edit Cart
+# Edit Cart
 
 ## Edit cart buttons
 * Edit the name of the cart
@@ -25,7 +25,7 @@ Select a cart to see the cart name, status, owner, creation and update dates, li
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/information.png)
 
 
-![Edit Cart] (https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/EditCart.png)
+![Edit Cart](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/EditCart.png)
 
 ### Within the cart there are options to view, edit, or remove individual records from the cart. 
 * View the bibliographic information from the spreadsheet for that item. 
