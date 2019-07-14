@@ -11,8 +11,11 @@
 8. Settings
 
 ## Setup options
-1. Select user: click on icon at top left to select user from drop-down menu
-	User can be created from Tables
+1. Select User: click on icon at top left to select **User** from drop-down menu
+	* **User** A new user can be created or an existing user name edited or deleted, from the Tables function screen
 2. Select Library system with radio button 
-	BPL or NYPL
+	* BPL or NYPL
+
+***
+
 Setup options can be accessed from any of the other screens
