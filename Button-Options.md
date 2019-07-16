@@ -6,6 +6,10 @@ Standard buttons used across all functions
 ## Edit
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/edit.png)
 * Make changes to existing table, sheet, grid
+## Copy
+![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/copy.png)
+* Create a copy of a cart, distribution, or grid.  Copy distribution can be assigned to another user
+
 ## Delete 
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/delete.png)
 * Delete from table, sheet, grid
