@@ -10,6 +10,7 @@
 ### ADD
 * Create a new Distribution 
 ### EDIT
+* Rename or make changes to the distribution, select Edit to access Locations
 ### COPY
 * Copy distribution to your profile or that of another user
 ### SAVE
