@@ -21,7 +21,7 @@
 ## Copying distribution
 ![Copy Grid](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/gridcopy.png)
 * When a Distribution is copied the user will be prompted to assign an owner, it can be assigned to any user
-![Copy Grid other user]https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/gridcopy1.png
+![Copy Grid other user](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/gridcopy1.png)
 ## Grids
 * Here are options to Add, Edit, Copy, Delete, and Save 
 * Double click to select
