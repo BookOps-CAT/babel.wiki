@@ -7,12 +7,16 @@
 * Create a profile for a category to create an associated distribution grid 
 * Double click on the name of the grid to select distribution
 
-![Add](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/add.png)
 to create a new Distribution 
-![Edit](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/edit.png)
+![Add](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/add.png)
+
 to make changes to the distribution
-![Copy](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/copy.png)
+![Edit](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/edit.png)
+
+to copy distribution to yourself or another user
+![Copy](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/copycart.png)
 to copy distribution to yourself or another user 
+to store the name and distribution
 ![Save](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/save.png)
 to store the name and distribution
 
