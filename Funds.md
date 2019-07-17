@@ -1,8 +1,19 @@
 # Funds - Create, Edit, and Delete fund codes
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/funds.png)
-## Setting Constraints
-* Select Branches, Audience, and Material and add or remove to the _'in'_ column
+## Creating Funds
+* Funds are shared by all users, but unique to each system
+* When creating funds for NYPL specify Branches or Research
+### Add or Edit fund code
+1. Create a name for the fund code using the correct code from the Sierra ILS.
+2. Add a brief description
+
+### Setting constraints
+* Move constraints from the 'Out' to the 'In' column using the add or remove buttons
 * Use standard windows _CTRL_ + _'Select with mouse'_ to select multiple lines at the same time
+1. Branches - Select branch codes from list
+2. Audience - Select Audience: Adult, Juvenile, Young Adult
+2. Material type - Select Material type
+
 
 ***
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/add.png)
