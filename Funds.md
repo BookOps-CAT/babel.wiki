@@ -1,4 +1,4 @@
-# Funds - Create, Edit, and Delete fund codes
+# Create, Edit, and Delete fund codes
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/funds.png)
 ## Creating Funds
 * Funds are shared by all users, but unique to each system
