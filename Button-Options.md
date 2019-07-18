@@ -34,3 +34,10 @@ Standard buttons used across all functions
 * Copy the contents of the cart
 ## Link ID's 
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/linkids.png)
+[Main](https://github.com/BookOps-CAT/babel/wiki/BABEL-2-MAIN)
+[Cart](https://github.com/BookOps-CAT/babel/wiki/Cart)
+[Carts](https://github.com/BookOps-CAT/babel/wiki/Carts)
+[Funds](https://github.com/BookOps-CAT/babel/wiki/Funds)
+[Grids](https://github.com/BookOps-CAT/babel/wiki/Grids)
+[Import](https://github.com/BookOps-CAT/babel/wiki/Import)
+[Tables](https://github.com/BookOps-CAT/babel/wiki/Tables)
