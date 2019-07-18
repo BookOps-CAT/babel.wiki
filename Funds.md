@@ -26,4 +26,10 @@
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/delete.png)
 * DELETE to remove a code and its associated values
 
-	
+[Main](https://github.com/BookOps-CAT/babel/wiki/BABEL-2-MAIN) |
+[Options](https://github.com/BookOps-CAT/babel/wiki/Button-Options) |
+[Cart](https://github.com/BookOps-CAT/babel/wiki/Cart) |
+[Carts](https://github.com/BookOps-CAT/babel/wiki/Carts) |
+[Grids](https://github.com/BookOps-CAT/babel/wiki/Grids) |
+[Import](https://github.com/BookOps-CAT/babel/wiki/Import) |
+[Tables](https://github.com/BookOps-CAT/babel/wiki/Tables) 	
