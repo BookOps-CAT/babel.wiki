@@ -3,9 +3,15 @@
 
 ### Within the cart there are options to view, edit, or remove individual records from the cart. 
 * View the bibliographic information from the spreadsheet for that item, _More_ tab contains vendor supplied summaries if available. 
-* Change language, vendor, audience, material, PO, order#, bib#, wlo#, and add order notes and comments for the entire cart.
+* Change language, vendor, audience, material, PO, order#, bib#, wlo#, and add order notes and comments for the entire cart
 * Edit language, vendor, audience, material, PO, order#, bib#, wlo#, and add order notes and comments, and modify grid distribution for an individual title in the cart
+* Edit resource, brings up an interface to change bibliographic information and price for an individual title in the cart
+* Delete removes an individual title from the cart
+![Edit Cart](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/editResource.png)
 
+## Search Sierra
+* Search Sierra runs a search of the Platform API for matching ISBN and UPC numbers
+![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/searchResults.png)
 
 ## Edit cart buttons
 * Edit the name of the cart
