@@ -4,6 +4,7 @@
 * Sheet template  -- select from drop-down menu or add a new template
 * Load -- select file to load as the vendor spreadsheet
 * Designate the correct rows and columns using integer values 
+* When the template is saved the columns selected to import will display in blue 
 * Import the sheet to name the cart
 
 ***
