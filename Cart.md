@@ -1,5 +1,5 @@
 # Edit Cart
-![Edit Cart](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/editCart.png)
+![Edit Cart](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/CartSearch.png)
 
 ### Within the cart there are options to view, edit, or remove individual records from the cart. 
 * View the bibliographic information from the spreadsheet for that item, _More_ tab contains vendor supplied summaries if available. 
@@ -12,6 +12,7 @@
 ## Search Sierra
 * Search Sierra runs a search of the Platform API for matching ISBN and UPC numbers
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/searchResults.png)
+* The Search also retrieves whether the ISBN exists in the Babel database
 
 ## Edit cart buttons
 * Edit the name of the cart
