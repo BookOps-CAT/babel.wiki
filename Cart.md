@@ -4,6 +4,7 @@
 ### Within the cart there are options to view, edit, or remove individual records from the cart. 
 * View the bibliographic information from the spreadsheet for that item, _More_ tab contains vendor supplied summaries if available. 
 * Change language, vendor, audience, material, PO, order#, bib#, wlo#, and add order notes and comments for the entire cart
+* Globally set the distribution for the cart and apply a grid to the entire cart
 * Edit language, vendor, audience, material, PO, order#, bib#, wlo#, and add order notes and comments, and modify grid distribution for an individual title in the cart
 * Edit resource, brings up an interface to change bibliographic information and price for an individual title in the cart
 * Delete removes an individual title from the cart
@@ -39,4 +40,6 @@
 [Funds](https://github.com/BookOps-CAT/babel/wiki/Funds) |
 [Grids](https://github.com/BookOps-CAT/babel/wiki/Grids) |
 [Import](https://github.com/BookOps-CAT/babel/wiki/Import) |
-[Tables](https://github.com/BookOps-CAT/babel/wiki/Tables) 
+[Search](https://github.com/BookOps-CAT/babel/wiki/Search) |
+[Settings](https://github.com/BookOps-CAT/babel/wiki/Settings) |
+[Tables](https://github.com/BookOps-CAT/babel/wiki/Tables)  
