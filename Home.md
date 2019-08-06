@@ -1,5 +1,5 @@
 Welcome to the Babel2 wiki!
-Babel is an enhanced crosswalk tool developed for BookOps - New York Public Library and Brooklyn Public Library - to take vendor data from a spreadsheet and create to MARC21 format bibliographic and order records in the Sierra ILS.
+Babel is an enhanced crosswalk tool developed for BookOps - New York Public Library and Brooklyn Public Library - to take vendor data from a spreadsheet and create MARC21 format bibliographic and order records in the Sierra ILS.
 # Table of Contents
 ### [Main menu](https://github.com/BookOps-CAT/babel/wiki/BABEL-2-MAIN)
 * Main menu functions
