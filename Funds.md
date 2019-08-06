@@ -32,4 +32,6 @@
 [Carts](https://github.com/BookOps-CAT/babel/wiki/Carts) |
 [Grids](https://github.com/BookOps-CAT/babel/wiki/Grids) |
 [Import](https://github.com/BookOps-CAT/babel/wiki/Import) |
-[Tables](https://github.com/BookOps-CAT/babel/wiki/Tables) 	
+[Search](https://github.com/BookOps-CAT/babel/wiki/Search) |
+[Settings](https://github.com/BookOps-CAT/babel/wiki/Settings) |
+[Tables](https://github.com/BookOps-CAT/babel/wiki/Tables)	
