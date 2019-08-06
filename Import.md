@@ -7,9 +7,9 @@
 * When the template is saved the columns selected to import will display in blue 
 * Import the sheet to name the cart
 
-***
-
 Note that vendor spreadsheets vary significantly as to data and formatting
+
+*** 
 
 [Main](https://github.com/BookOps-CAT/babel/wiki/BABEL-2-MAIN) |
 [Options](https://github.com/BookOps-CAT/babel/wiki/Button-Options) |
@@ -17,4 +17,6 @@ Note that vendor spreadsheets vary significantly as to data and formatting
 [Carts](https://github.com/BookOps-CAT/babel/wiki/Carts) |
 [Funds](https://github.com/BookOps-CAT/babel/wiki/Funds) |
 [Grids](https://github.com/BookOps-CAT/babel/wiki/Grids) |
-[Tables](https://github.com/BookOps-CAT/babel/wiki/Tables) 
+[Search](https://github.com/BookOps-CAT/babel/wiki/Search) |
+[Settings](https://github.com/BookOps-CAT/babel/wiki/Settings) |
+[Tables](https://github.com/BookOps-CAT/babel/wiki/Tables)
