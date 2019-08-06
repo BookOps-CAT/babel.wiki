@@ -4,6 +4,7 @@
 * Double click on the selected underlined text in the second column to view, add, edit, or remove saved values.
 * Use the buttons to  ADD, EDIT, DELETE, and SAVE 
 * Remember to save changes.
+
 ![Table - Audience](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/TableAudience.png)
 
 # Table options
@@ -28,3 +29,6 @@ Note that here is where values can be added, such as a language or User name if 
 [Funds](https://github.com/BookOps-CAT/babel/wiki/Funds) |
 [Grids](https://github.com/BookOps-CAT/babel/wiki/Grids) |
 [Import](https://github.com/BookOps-CAT/babel/wiki/Import) |
+[Search](https://github.com/BookOps-CAT/babel/wiki/Search) |
+[Settings](https://github.com/BookOps-CAT/babel/wiki/Settings) |
+[Tables](https://github.com/BookOps-CAT/babel/wiki/Tables)
