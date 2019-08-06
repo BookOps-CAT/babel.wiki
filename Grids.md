@@ -35,11 +35,16 @@
 * Copy location grid adds a copy of selected grid to the list of available grids in the distribution.  This can then be renamed and modified as needed 
 ***
 
-Note:  Multiple grids can be set up for Distributions
+Note:  Multiple grids can be set up for each Distribution.  Distributions and grids can also be created and copied from the Cart.
+
+***
+
 [Main](https://github.com/BookOps-CAT/babel/wiki/BABEL-2-MAIN) |
 [Options](https://github.com/BookOps-CAT/babel/wiki/Button-Options) |
 [Cart](https://github.com/BookOps-CAT/babel/wiki/Cart) |
 [Carts](https://github.com/BookOps-CAT/babel/wiki/Carts) |
 [Funds](https://github.com/BookOps-CAT/babel/wiki/Funds) |
 [Import](https://github.com/BookOps-CAT/babel/wiki/Import) |
-[Tables](https://github.com/BookOps-CAT/babel/wiki/Tables) 
+[Search](https://github.com/BookOps-CAT/babel/wiki/Search) |
+[Settings](https://github.com/BookOps-CAT/babel/wiki/Settings) |
+[Tables](https://github.com/BookOps-CAT/babel/wiki/Tables)
