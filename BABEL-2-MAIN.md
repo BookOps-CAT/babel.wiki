@@ -27,4 +27,6 @@ Setup options can be accessed from any of the other screens
 [Funds](https://github.com/BookOps-CAT/babel/wiki/Funds) |
 [Grids](https://github.com/BookOps-CAT/babel/wiki/Grids) |
 [Import](https://github.com/BookOps-CAT/babel/wiki/Import) |
+[Search](https://github.com/BookOps-CAT/babel/wiki/Search) |
+[Settings](https://github.com/BookOps-CAT/babel/wiki/Settings) |
 [Tables](https://github.com/BookOps-CAT/babel/wiki/Tables) 
