@@ -3,6 +3,7 @@
 
 ### Within the cart there are options to view, edit, or remove individual records from the cart. 
 * View the bibliographic information from the spreadsheet for that item, _More_ tab contains vendor supplied summaries if available. 
+* Once funds are applied to the cart the widget will keep a tally of funds
 * Change language, vendor, audience, material, PO, order#, bib#, wlo#, and add order notes and comments for the entire cart
 * Globally set the distribution for the cart and apply a grid to the entire cart
 * Edit language, vendor, audience, material, PO, order#, bib#, wlo#, and add order notes and comments, and modify grid distribution for an individual title in the cart
