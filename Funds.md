@@ -22,6 +22,9 @@
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/edit.png)
 * EDIT to modify an existing code name, description and parameters
 
+![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/save.png)
+* SAVE changes
+
 
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/delete.png)
 * DELETE to remove a code and its associated values
