@@ -8,6 +8,8 @@
 * Globally set the distribution for the cart and apply a grid to the entire cart
 * Edit language, vendor, audience, material, PO, order#, bib#, wlo#, and add order notes and comments, and modify grid distribution for an individual title in the cart
 * Edit resource, brings up an interface to change bibliographic information and price for an individual title in the cart
+* Search Sierra for existing holdings
+* Tabulate the number of titles, copies, and dollar amount allocated to each location in the cart
 * Delete removes an individual title from the cart
 ![Edit Cart](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/editResource.png)
 
@@ -15,7 +17,6 @@
 * Search Sierra runs a search of the Platform API for matching ISBN and UPC numbers
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/searchResults.png)
 * The Search also retrieves whether the ISBN exists in the Babel database
-
 ## Edit cart buttons
 * Edit the name of the cart
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/edit.png)
@@ -31,6 +32,8 @@
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/delete.png)
 * Search Sierra 
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/searchsierra.png)
+* Tabulate Cart
+![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/tabulate.png)
 * Go to Help pages
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/information.png)
 
