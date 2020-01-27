@@ -25,11 +25,13 @@
 
 ## Edit cart buttons
 * Add an additional title to the cart
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/addtocart.png
+![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/addtocart.png)
 * Edit the name of the cart
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/edit.png)
-*   Save progress working on the cart
+* Save progress working on the cart
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/save.png)
+* Add an additional distribution or combine distributions to selected titles in cart
+![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/addDist.png)
 * Apply funds to the entire cart
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/applyfunds.png)
 * Validate cart
