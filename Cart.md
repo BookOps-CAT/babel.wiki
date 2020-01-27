@@ -8,7 +8,7 @@
 * Globally set the distribution for the cart and apply a grid to the entire cart
 * Edit language, vendor, audience, material, PO, order#, bib#, wlo#, and add order notes and comments, and modify grid distribution for an individual title in the cart
 * Add additional individual title to cart
-![Add Title](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/AddTitle.png
+![Add Title](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/AddTitle.png)
 * Edit resource, brings up an interface to change bibliographic information and price for an individual title in the cart 
 ![Edit Cart](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/editResource.png)
 
@@ -53,5 +53,6 @@
 [Grids](https://github.com/BookOps-CAT/babel/wiki/Grids) |
 [Import](https://github.com/BookOps-CAT/babel/wiki/Import) |
 [Search](https://github.com/BookOps-CAT/babel/wiki/Search) |
+[Search](https://github.com/BookOps-CAT/babel/wiki/Reports) |
 [Settings](https://github.com/BookOps-CAT/babel/wiki/Settings) |
 [Tables](https://github.com/BookOps-CAT/babel/wiki/Tables)  
