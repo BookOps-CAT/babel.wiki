@@ -1,14 +1,17 @@
 # Edit Cart
 ![Edit Cart](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/CartSearch.png)
 
-### Within the cart there are options to view, edit, or remove individual records from the cart. 
+### Within the cart there are options to view, add, edit, or remove individual records from the cart. 
 * View the bibliographic information from the spreadsheet for that item, _More_ tab contains vendor supplied summaries if available. 
 * Once funds are applied to the cart the widget will keep a tally of funds
 * Change language, vendor, audience, material, PO, order#, bib#, wlo#, and add order notes and comments for the entire cart
 * Globally set the distribution for the cart and apply a grid to the entire cart
 * Edit language, vendor, audience, material, PO, order#, bib#, wlo#, and add order notes and comments, and modify grid distribution for an individual title in the cart
+* Add additional individual title to cart
+![Add Title](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/AddTitle.png
 * Edit resource, brings up an interface to change bibliographic information and price for an individual title in the cart 
 ![Edit Cart](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/editResource.png)
+
 
 ## Search Sierra
 * Search Sierra runs a search of the Platform API for matching ISBN and UPC numbers
@@ -21,6 +24,8 @@
 
 
 ## Edit cart buttons
+* Add an additional title to the cart
+![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/addtocart.png
 * Edit the name of the cart
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/edit.png)
 *   Save progress working on the cart
