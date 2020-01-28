@@ -24,11 +24,11 @@ Note that here is where values can be added, such as a language or User name if 
 ***
 [Main](https://github.com/BookOps-CAT/babel/wiki/BABEL-2-MAIN) |
 [Options](https://github.com/BookOps-CAT/babel/wiki/Button-Options) |
-[Cart](https://github.com/BookOps-CAT/babel/wiki/Cart) |
 [Carts](https://github.com/BookOps-CAT/babel/wiki/Carts) |
+[Carts](https://github.com/BookOps-CAT/babel/wiki/Cart) |
 [Funds](https://github.com/BookOps-CAT/babel/wiki/Funds) |
 [Grids](https://github.com/BookOps-CAT/babel/wiki/Grids) |
 [Import](https://github.com/BookOps-CAT/babel/wiki/Import) |
 [Search](https://github.com/BookOps-CAT/babel/wiki/Search) |
-[Settings](https://github.com/BookOps-CAT/babel/wiki/Settings) |
-[Tables](https://github.com/BookOps-CAT/babel/wiki/Tables)
+[Reports](https://github.com/BookOps-CAT/babel/wiki/Reports) |
+[Settings](https://github.com/BookOps-CAT/babel/wiki/Settings) 
