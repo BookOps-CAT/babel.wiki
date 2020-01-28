@@ -35,6 +35,6 @@
 [Grids](https://github.com/BookOps-CAT/babel/wiki/Grids) |
 [Import](https://github.com/BookOps-CAT/babel/wiki/Import) |
 [Search](https://github.com/BookOps-CAT/babel/wiki/Search) |
-[Search](https://github.com/BookOps-CAT/babel/wiki/Reports) |
+[Reports](https://github.com/BookOps-CAT/babel/wiki/Reports) |
 [Settings](https://github.com/BookOps-CAT/babel/wiki/Settings) |
 [Tables](https://github.com/BookOps-CAT/babel/wiki/Tables)  
