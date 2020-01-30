@@ -11,7 +11,10 @@
 ![Add Title](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/AddTitle.png)
 * Edit resource, brings up an interface to change bibliographic information and price for an individual title in the cart 
 ![Edit Cart](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/editResource.png)
-* Search !([Search](https://github.com/BookOps-CAT/babel/wiki/Search) within a cart for title, ISBN, UPC, or other data.  Double click the title to go to that item in cart.
+* Search !([Search](https://github.com/BookOps-CAT/babel/wiki/Search) within a cart for ISBN, UPC, WLO#, Order#, Bib#, Other#, Title or Author.  
+Double click the title to go to that item in cart.
+![Search and go to record](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/editResource.png)
+
 
 ## Search Sierra
 * Search Sierra runs a search of the Platform API for matching ISBN and UPC numbers
