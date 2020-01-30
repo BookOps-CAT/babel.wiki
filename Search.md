@@ -19,6 +19,7 @@
 [Carts](https://github.com/BookOps-CAT/babel/wiki/Carts) |
 [Funds](https://github.com/BookOps-CAT/babel/wiki/Funds) |
 [Grids](https://github.com/BookOps-CAT/babel/wiki/Grids) |
-[Import](https://github.com/BookOps-CAT/babel/wiki/Import) |
+[Import](https://github.com/BookOps-CAT/babel/wiki/Import)|
+[Reports](https://github.com/BookOps-CAT/babel/wiki/Reports)|
 [Settings](https://github.com/BookOps-CAT/babel/wiki/Settings) |
 [Tables](https://github.com/BookOps-CAT/babel/wiki/Tables)
