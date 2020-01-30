@@ -10,10 +10,13 @@
 * Add additional individual title to cart
 ![Add Title](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/AddTitle.png)
 * Edit resource, brings up an interface to change bibliographic information and price for an individual title in the cart 
-![Edit Cart](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/editResource.png)
+![Edit title](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/editResource.png)
+*Add Distribution 
+Apply additional distribution grids to selected titles in cart
+![]![Edit title](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/ApplyDist.png)
 * Search !([Search](https://github.com/BookOps-CAT/babel/wiki/Search) within a cart for ISBN, UPC, WLO#, Order#, Bib#, Other#, Title or Author.  
 Double click the title to go to that item in cart.
-![Search and go to record](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/editResource.png)
+![Search and go to record](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/SearchGoTo.png)
 
 
 ## Search Sierra
