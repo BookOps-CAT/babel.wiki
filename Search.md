@@ -9,8 +9,15 @@
 * Other #
 * UPC
 * WLO #
-### * Other functionality will be added with later versions
 
+***
+# Go to record within cart
+![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/Search2.png)
+Within a cart, search: 
+* ISBN   :   * UPC   :   * WLO#   : * Order#   
+* Bib#   :   * Other#  :   * Title   :   * Author
+* Double click the record to go to that record in the cart.
+ 
 
 ***
 [Main](https://github.com/BookOps-CAT/babel/wiki/BABEL-2-MAIN) |
