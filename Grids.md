@@ -1,5 +1,5 @@
 # Grids and Distributions
-![Grids](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/grids.png)
+![Grids](https://github.com/BookOps-CAT/babel/blob/main/docs/img/grids.png)
 ## Select user and system 
 * Note that Grids are user and system specific
 
@@ -19,9 +19,9 @@
 
 ***
 ## Copying distribution
-![Copy Grid](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/gridcopy.png)
+![Copy Grid](https://github.com/BookOps-CAT/babel/blob/main/docs/img/gridcopy.png)
 * When a Distribution is copied the user will be prompted to assign an owner, it can be assigned to any user
-![Copy Grid other user](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/gridcopy1.png)
+![Copy Grid other user](https://github.com/BookOps-CAT/babel/blob/main/docs/img/gridcopy1.png)
 ## Grids
 * Here are options to Add, Edit, Copy, Delete, and Save 
 * Double click to select
