@@ -1,6 +1,6 @@
 ![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/settings.png)
 ## Use the Settings to set/change Babel's MySQL database configuration and to provide NYPL Platform and BPL Solr credentials. Secrets are stored in the Windows Credential Manager.
-### These should be set up with installation but can be modified through Settings   
+### These should be set up during the installation but can be modified through Settings   
 
 ***
 
