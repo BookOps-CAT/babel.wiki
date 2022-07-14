@@ -1,5 +1,5 @@
 # Main Menu
-![Main Menu](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/Main.png)
+![Main Menu](https://github.com/BookOps-CAT/babel/blob/main/docs/img/Main.png)
 ## Main Menu Functions
 1. Import
 2. Cart
