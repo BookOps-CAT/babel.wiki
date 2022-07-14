@@ -1,6 +1,6 @@
 # Import
 
-![Import](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/import.png)
+![Import](https://github.com/BookOps-CAT/babel/blob/main/docs/img/import.png)
 * Sheet template  -- select from drop-down menu or add a new template
 * Load -- select file to load as the vendor spreadsheet
 * Designate the correct rows and columns using integer values 
