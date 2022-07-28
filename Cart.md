@@ -32,7 +32,7 @@ The feature uses ISBNs and UPCs numbers if present on a resource to query BPL an
 
 Additionally, the application provides means to lookup item records attached to exisitng in Sierra record by double clicking on the duplicate in Sierra icon:
 
-![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/searchResults.png)
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/dup-results.png)
 
 ## Tabulate Cart
 * View a Cart Summary of the number of titles, copies, and dollar amount allocated to each location in the cart
