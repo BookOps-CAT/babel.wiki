@@ -1,39 +1,39 @@
 Standard buttons used across all functions
 
 ## Add 
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/add.png)
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/add.png)
 * Add a new line to table, sheet, grid,
 ## Edit
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/edit.png)
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/edit.png)
 * Make changes to existing table, sheet, grid
 ## Copy
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/copy.png)
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/copy.png)
 * Create a copy of a cart, distribution, or grid.  Copy distribution can be assigned to another user
 
 ## Delete 
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/delete.png)
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/delete.png)
 * Delete from table, sheet, grid
 ## Save 
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/save.png)
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/save.png)
 * Save table, sheet, grid
 ## Information 
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/information.png) 
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/information.png) 
 
 ***
 
 
 ## Additional buttons used for [Cart](https://github.com/BookOps-CAT/babel/wiki/Cart)
 ## Create MARC file
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/creMARC.png)
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/creMARC.png)
 * Create a MARC file using the data in the cart
 ## Create Order Sheet
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/createorder.png)
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/createorder.png)
 * Create an Order Sheet using the data in the cart
 ## Copy Cart
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/copycart.png)
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/copycart.png)
 * Copy the contents of the cart
 ## Link ID's 
-![](https://github.com/BookOps-CAT/babel/blob/master/babel/help/helpPngs/linkids.png)
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/linkids.png)
 ***
 [Main](https://github.com/BookOps-CAT/babel/wiki/BABEL-2-MAIN) |
 [Cart](https://github.com/BookOps-CAT/babel/wiki/Cart) |
