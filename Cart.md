@@ -26,15 +26,14 @@ Double click the title to go to that item in cart
 
 ## Search Sierra
 The `search sierra` functionality allows to quickly query BPL and NYPL catalogs to find any matching records (duplicates) for orders in the current cart.
-The results of the search are displayed as small color coded icons next to resource title.
-![](https://github.com/BookOps-CAT/babel/blob/master/main/docs/img/Letter-C-icon.png)
-![](https://github.com/BookOps-CAT/babel/blob/master/main/docs/img/paystation-circle-icon.png)
-![](https://github.com/BookOps-CAT/babel/blob/master/main/docs/img/playstation-cross-icon.png)
-![](https://github.com/BookOps-CAT/babel/blob/master/main/docs/img/playstation-triangle-icon.png)
+The feature uses ISBNs and UPCs numbers if present on a resource to query BPL and NYPL middleware. The results of the search are displayed as small color coded icons next to resource title:
 
-* Search Sierra runs a search of the Platform API for matching ISBN and UPC numbers
-![](https://github.com/BookOps-CAT/babel/blob/master/main/docs/img/searchResults.png)
-* The Search also retrieves whether the ISBN exists in the Babel database
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/searchResults.png)
+
+Additionally, the application provides means to lookup item records attached to exisitng in Sierra record by double clicking on the duplicate in Sierra icon:
+
+![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/searchResults.png)
+
 ## Tabulate Cart
 * View a Cart Summary of the number of titles, copies, and dollar amount allocated to each location in the cart
 ![](https://github.com/BookOps-CAT/babel/blob/main/docs/img/tabCart.png)
