@@ -1,14 +1,14 @@
 # Main Menu
 ![Main Menu](https://github.com/BookOps-CAT/babel/blob/main/docs/img/Main.png)
 ## Main Menu Functions
-1. Import
-2. Cart
-3. Reports
-4. Search
-5. Grids
-6. Funds
-7. Tables	
-8. Settings
+1. Import (ingesting spreadsheets with data)
+2. Cart (enhacement of order data and its conversion to MARC21 format)
+3. Reports (reporting tools available for viewing and download in csv format)
+4. Search (search across entrire Babel database)
+5. Grids (material distribution templates)
+6. Funds (Sierra funds)
+7. Tables (Babel database tables values)
+8. Settings (database and middleware configuration)
 
 ## Setup options
 1. Select User: click on icon at top left to select **User** from drop-down menu
